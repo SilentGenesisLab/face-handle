@@ -1,7 +1,7 @@
 fastapi>=0.111.0
 uvicorn[standard]>=0.29.0
 onnxruntime>=1.18.0        # GPU 版改为 onnxruntime-gpu
-opencv-python>=4.9.0
+opencv-python-headless>=4.9.0
 numpy>=1.26.0
 python-multipart>=0.0.9    # FastAPI 文件上传依赖
 httpx>=0.27.0              # URL 接口异步下载
