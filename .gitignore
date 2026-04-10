@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model weights & datasets (too large / not source)
+*.pt
+*.onnx
+*.engine
+*.bin
+*.safetensors
+
+# Test / sample media
+test.mp4
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# IDE / local settings
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp / outputs
+*.log
+tmp/
+output/
